@@ -1,0 +1,29 @@
+# Build outputs
+/build/
+/dist/
+/release/
+*.exe
+*.dll
+*.lib
+*.exp
+*.ilk
+*.pdb
+*.obj
+*.a
+
+# Generated help
+*.chm
+
+# Editor / temporary files
+*.bak
+*.tmp
+*.temp
+*.log
+*.cache
+Thumbs.db
+Desktop.ini
+
+# PureBasic backups and local files
+*.pb.cfg
+*.pbi.cfg
+
