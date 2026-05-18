@@ -80,17 +80,6 @@ Les exemples sont dans `demo/examples/` et couvrent les gadgets individuellement
 
 Le fichier `demo/Demo.pb` propose une vitrine plus complète du projet.
 
-## Publication GitHub
-
-Le dépôt est pense pour versionner le code source, les exemples et les sources de documentation.
-
-Les artefacts générés localement ne doivent pas être commits :
-
-- DLL
-- executables de demo
-- fichier `.chm` compilé
-- sorties temporaires PureBasic
-
 ## Licence
 
 Aucune licence n'est encore declaree dans ce dépôt. Avant publication publique, il est recommandé d'ajouter un fichier `LICENSE` adapte à votre mode de distribution.
